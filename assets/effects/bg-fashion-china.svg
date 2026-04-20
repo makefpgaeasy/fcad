@@ -1,0 +1,38 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F3ED"/>
+      <stop offset="1" stop-color="#F3F7F4"/>
+    </linearGradient>
+    <linearGradient id="redGold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#B33A2B"/>
+      <stop offset="1" stop-color="#D1A86A"/>
+    </linearGradient>
+    <pattern id="lattice" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M0 32H64M32 0V64" stroke="#C8B9A6" stroke-width="1" opacity="0.35"/>
+      <path d="M0 0L64 64M64 0L0 64" stroke="#D6C9B8" stroke-width="0.8" opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#base)"/>
+
+  <rect x="1320" y="70" width="530" height="530" rx="24" fill="url(#lattice)" opacity="0.35"/>
+  <rect x="70" y="560" width="420" height="420" rx="24" fill="url(#lattice)" opacity="0.25"/>
+
+  <path d="M-80 170C110 20 340 20 540 180" stroke="#B33A2B" stroke-width="5" opacity="0.22"/>
+  <path d="M-30 230C150 90 360 90 530 240" stroke="#D1A86A" stroke-width="4" opacity="0.22"/>
+  <path d="M10 290C170 165 360 165 510 300" stroke="#B33A2B" stroke-width="3" opacity="0.2"/>
+
+  <path d="M1400 850C1500 740 1650 740 1760 850" stroke="#B33A2B" stroke-width="4" opacity="0.18"/>
+  <path d="M1360 910C1470 790 1650 790 1785 920" stroke="#D1A86A" stroke-width="3" opacity="0.2"/>
+
+  <circle cx="1650" cy="190" r="110" fill="none" stroke="#B33A2B" stroke-width="2" opacity="0.25"/>
+  <circle cx="1650" cy="190" r="78" fill="none" stroke="#D1A86A" stroke-width="2" opacity="0.22"/>
+  <circle cx="1650" cy="190" r="48" fill="none" stroke="#B33A2B" stroke-width="1.5" opacity="0.18"/>
+
+  <path d="M1540 170C1580 130 1720 130 1760 170" stroke="url(#redGold)" stroke-width="2" opacity="0.35"/>
+  <path d="M1540 210C1580 170 1720 170 1760 210" stroke="url(#redGold)" stroke-width="2" opacity="0.35"/>
+
+  <rect x="0" y="0" width="1920" height="16" fill="#B33A2B" opacity="0.1"/>
+  <rect x="0" y="1064" width="1920" height="16" fill="#B33A2B" opacity="0.1"/>
+</svg>

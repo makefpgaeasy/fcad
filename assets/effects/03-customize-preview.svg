@@ -1,0 +1,54 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7F0"/>
+      <stop offset="1" stop-color="#EFF8F9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg3)"/>
+  <rect x="30" y="30" width="1380" height="840" rx="24" fill="#FFFFFF" stroke="#E1DED6"/>
+  <text x="70" y="85" font-family="Segoe UI" font-size="30" font-weight="700" fill="#2A2925">定制工作台</text>
+
+  <rect x="70" y="120" width="360" height="700" rx="16" fill="#FAF8F4" stroke="#E6E2D8"/>
+  <text x="95" y="165" font-family="Segoe UI" font-size="18" fill="#4C493F">定制参数</text>
+  <text x="95" y="205" font-family="Segoe UI" font-size="14" fill="#666152">版型</text>
+  <rect x="95" y="220" width="300" height="40" rx="8" fill="#FFFFFF" stroke="#E6E2D8"/>
+  <text x="115" y="246" font-family="Segoe UI" font-size="13" fill="#666152">标准合身</text>
+
+  <text x="95" y="285" font-family="Segoe UI" font-size="14" fill="#666152">长度偏移</text>
+  <rect x="95" y="300" width="300" height="8" rx="4" fill="#ECE8DE"/>
+  <rect x="95" y="300" width="180" height="8" rx="4" fill="#C27A2B"/>
+
+  <text x="95" y="345" font-family="Segoe UI" font-size="14" fill="#666152">领型</text>
+  <rect x="95" y="360" width="300" height="40" rx="8" fill="#FFFFFF" stroke="#E6E2D8"/>
+  <text x="115" y="386" font-family="Segoe UI" font-size="13" fill="#666152">宽角领</text>
+
+  <text x="95" y="425" font-family="Segoe UI" font-size="14" fill="#666152">面料</text>
+  <rect x="95" y="440" width="140" height="90" rx="10" fill="#E7D9CB"/>
+  <rect x="255" y="440" width="140" height="90" rx="10" fill="#D9E5DE"/>
+  <text x="95" y="565" font-family="Segoe UI" font-size="14" fill="#666152">颜色</text>
+  <circle cx="120" cy="595" r="14" fill="#C27A2B"/>
+  <circle cx="160" cy="595" r="14" fill="#3D5560"/>
+  <circle cx="200" cy="595" r="14" fill="#2F6E5E"/>
+
+  <rect x="95" y="650" width="300" height="46" rx="10" fill="#2A5A50"/>
+  <text x="170" y="678" font-family="Segoe UI" font-size="14" fill="#FFFFFF">保存版本</text>
+  <rect x="95" y="710" width="300" height="46" rx="10" fill="#C27A2B"/>
+  <text x="160" y="738" font-family="Segoe UI" font-size="14" fill="#FFFFFF">生成图纸</text>
+
+  <rect x="460" y="120" width="580" height="700" rx="16" fill="#F9FCFB" stroke="#E1E9E5"/>
+  <text x="490" y="165" font-family="Segoe UI" font-size="18" fill="#4C493F">实时试穿预览</text>
+  <rect x="490" y="185" width="520" height="600" rx="12" fill="#FFFFFF" stroke="#E1E9E5"/>
+  <circle cx="750" cy="290" r="44" fill="#E7EFEA"/>
+  <rect x="710" y="334" width="80" height="190" rx="30" fill="#B97A35"/>
+  <rect x="692" y="525" width="50" height="150" rx="20" fill="#3B5E69"/>
+  <rect x="758" y="525" width="50" height="150" rx="20" fill="#3B5E69"/>
+  <text x="530" y="745" font-family="Segoe UI" font-size="13" fill="#738077">正视图 • 垂坠模拟 • 褶皱等级: 中</text>
+
+  <rect x="1060" y="120" width="320" height="700" rx="16" fill="#FAF8F4" stroke="#E6E2D8"/>
+  <text x="1090" y="165" font-family="Segoe UI" font-size="18" fill="#4C493F">效果对比</text>
+  <rect x="1090" y="190" width="260" height="250" rx="12" fill="#FFFFFF" stroke="#E6E2D8"/>
+  <text x="1110" y="225" font-family="Segoe UI" font-size="13" fill="#666152">原始款式</text>
+  <rect x="1090" y="460" width="260" height="250" rx="12" fill="#FFFFFF" stroke="#E6E2D8"/>
+  <text x="1110" y="495" font-family="Segoe UI" font-size="13" fill="#666152">定制款式</text>
+</svg>

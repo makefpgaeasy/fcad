@@ -1,0 +1,53 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F7FF"/>
+      <stop offset="1" stop-color="#ECF8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg2)"/>
+  <rect x="40" y="30" width="1360" height="840" rx="24" fill="#FFFFFF" stroke="#D6DFE8"/>
+  <text x="80" y="90" font-family="Segoe UI" font-size="30" font-weight="700" fill="#1D2A3A">智能量体</text>
+
+  <rect x="80" y="120" width="520" height="700" rx="18" fill="#F7FAFE" stroke="#D6DFE8"/>
+  <text x="105" y="165" font-family="Segoe UI" font-size="18" fill="#32465A">拍摄指南</text>
+  <rect x="105" y="190" width="470" height="180" rx="12" fill="#EAF2FC"/>
+  <text x="130" y="235" font-family="Segoe UI" font-size="14" fill="#4E6378">正视图 • 2米距离 • 纯色背景</text>
+  <rect x="105" y="390" width="145" height="125" rx="10" fill="#EAF2FC"/>
+  <rect x="267" y="390" width="145" height="125" rx="10" fill="#EAF2FC"/>
+  <rect x="429" y="390" width="145" height="125" rx="10" fill="#EAF2FC"/>
+  <text x="130" y="535" font-family="Segoe UI" font-size="13" fill="#4E6378">正面</text>
+  <text x="293" y="535" font-family="Segoe UI" font-size="13" fill="#4E6378">侧面</text>
+  <text x="453" y="535" font-family="Segoe UI" font-size="13" fill="#4E6378">背面</text>
+
+  <rect x="105" y="570" width="470" height="220" rx="12" fill="#FFFFFF" stroke="#D6DFE8"/>
+  <text x="130" y="610" font-family="Segoe UI" font-size="15" fill="#4E6378">输入身高</text>
+  <rect x="130" y="625" width="180" height="44" rx="8" fill="#F7FAFE" stroke="#CAD8E7"/>
+  <text x="150" y="653" font-family="Segoe UI" font-size="14" fill="#4E6378">170 cm</text>
+  <text x="130" y="700" font-family="Segoe UI" font-size="15" fill="#4E6378">置信度</text>
+  <rect x="130" y="715" width="360" height="16" rx="8" fill="#E5EDF8"/>
+  <rect x="130" y="715" width="290" height="16" rx="8" fill="#2670C8"/>
+  <text x="500" y="729" font-family="Segoe UI" font-size="12" fill="#2670C8">0.81</text>
+
+  <rect x="630" y="120" width="730" height="700" rx="18" fill="#F7FAFE" stroke="#D6DFE8"/>
+  <text x="660" y="165" font-family="Segoe UI" font-size="18" fill="#32465A">体型特征点提取</text>
+  <rect x="660" y="190" width="320" height="590" rx="14" fill="#FFFFFF" stroke="#D6DFE8"/>
+  <circle cx="820" cy="270" r="40" fill="#DBE8FA"/>
+  <rect x="785" y="310" width="70" height="180" rx="28" fill="#DBE8FA"/>
+  <line x1="820" y1="250" x2="820" y2="515" stroke="#2670C8" stroke-width="2" stroke-dasharray="6 6"/>
+  <line x1="770" y1="350" x2="870" y2="350" stroke="#2670C8" stroke-width="2" stroke-dasharray="6 6"/>
+  <line x1="760" y1="420" x2="880" y2="420" stroke="#2670C8" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <rect x="1000" y="190" width="330" height="590" rx="14" fill="#FFFFFF" stroke="#D6DFE8"/>
+  <text x="1030" y="235" font-family="Segoe UI" font-size="16" fill="#32465A">提取参数</text>
+  <text x="1030" y="275" font-family="Segoe UI" font-size="14" fill="#4E6378">肩宽: 39.8 cm</text>
+  <text x="1030" y="308" font-family="Segoe UI" font-size="14" fill="#4E6378">胸围: 88.5 cm</text>
+  <text x="1030" y="341" font-family="Segoe UI" font-size="14" fill="#4E6378">腰围: 69.2 cm</text>
+  <text x="1030" y="374" font-family="Segoe UI" font-size="14" fill="#4E6378">臀围: 93.1 cm</text>
+  <text x="1030" y="407" font-family="Segoe UI" font-size="14" fill="#4E6378">袖长: 56.4 cm</text>
+  <text x="1030" y="440" font-family="Segoe UI" font-size="14" fill="#4E6378">内侧裤长: 74.6 cm</text>
+  <text x="1030" y="495" font-family="Segoe UI" font-size="14" fill="#4E6378">体型: X型</text>
+  <text x="1030" y="528" font-family="Segoe UI" font-size="14" fill="#4E6378">肩型: 溜肩</text>
+  <rect x="1030" y="575" width="210" height="46" rx="10" fill="#1E5EA8"/>
+  <text x="1080" y="603" font-family="Segoe UI" font-size="14" fill="#FFFFFF">确认档案</text>
+</svg>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitTailor Web 原型</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay">
+      <h1>FitTailor 浏览器版原型</h1>
+      <p>照片量体 · 流行选款 · 个性定制 · 图纸导出 · 上身预览</p>
+      <div class="theme-switch" role="group" aria-label="主题切换">
+        <button id="themeBusiness" class="theme-btn is-active" type="button">商务版</button>
+        <button id="themeChina" class="theme-btn" type="button">国潮版</button>
+      </div>
+      <div class="hero-badges">
+        <span>本地可运行</span>
+        <span>支持真人案例导出</span>
+        <span>支持图纸文件生成</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel step">
+      <h2><span class="step-index">01</span>智能量体输入</h2>
+      <p class="section-desc">上传三视图并输入身高体重，生成可用于定制的体型参数。</p>
+      <div class="grid-2">
+        <label>正面照
+          <input id="frontPhoto" type="file" accept="image/*">
+        </label>
+        <label>侧面照
+          <input id="sidePhoto" type="file" accept="image/*">
+        </label>
+        <label>背面照
+          <input id="backPhoto" type="file" accept="image/*">
+        </label>
+        <label>身高（cm）
+          <input id="height" type="number" value="168" min="140" max="210">
+        </label>
+        <label>体重（kg，可选）
+          <input id="weight" type="number" value="54" min="35" max="140">
+        </label>
+      </div>
+      <div class="action-row">
+        <button id="extractBtn" class="primary">提取身体参数</button>
+      </div>
+      <div id="measureResult" class="result"></div>
+    </section>
+
+    <section class="panel step">
+      <h2><span class="step-index">02</span>流行时装选择</h2>
+      <p class="section-desc">根据体型和场景偏好选择推荐款式。</p>
+      <div id="styleCards" class="cards"></div>
+    </section>
+
+    <section class="panel step">
+      <h2><span class="step-index">03</span>个性化定制</h2>
+      <p class="section-desc">调整版型、领型、颜色和衣长偏移，实时生成定制参数。</p>
+      <div class="grid-3">
+        <label>版型
+          <select id="fit">
+            <option value="修身">修身</option>
+            <option value="标准" selected>标准</option>
+            <option value="宽松">宽松</option>
+          </select>
+        </label>
+        <label>领型
+          <select id="collar">
+            <option value="V领">V领</option>
+            <option value="方领">方领</option>
+            <option value="立领" selected>立领</option>
+          </select>
+        </label>
+        <label>颜色
+          <input id="color" type="color" value="#4b5f6f">
+        </label>
+      </div>
+      <label>衣长偏移：<span id="lengthVal">0</span> cm
+        <input id="lengthOffset" type="range" min="-5" max="8" value="0">
+      </label>
+      <div class="action-row">
+        <button id="previewBtn" class="primary">生成预期效果</button>
+      </div>
+    </section>
+
+    <section class="panel split step">
+      <div>
+        <h2><span class="step-index">04</span>预期效果展示（基于体型）</h2>
+        <p class="section-desc">展示定制后轮廓变化与视觉建议。</p>
+        <div class="avatar-stage">
+          <img id="previewImage" class="preview-image" alt="融合预览图" />
+          <div id="avatarHead" class="avatar-head"></div>
+          <div id="avatarBody" class="avatar-body"></div>
+          <div id="avatarLegL" class="avatar-leg"></div>
+          <div id="avatarLegR" class="avatar-leg"></div>
+        </div>
+        <div id="previewSummary" class="result"></div>
+      </div>
+      <div>
+        <h2><span class="step-index">05</span>版式预览与导出</h2>
+        <p class="section-desc">根据体型生成的裁剪版片预览及图纸导出。</p>
+        <div id="patternPreview" class="pattern-stage">
+          <div class="pattern-placeholder">请先生成预期效果以获得定制版片预览</div>
+        </div>
+        <div class="action-row" style="margin-top: 15px;">
+          <button id="exportBtn" class="primary">生成图纸文件包</button>
+        </div>
+        <ul id="exportList" class="export-list"></ul>
+      </div>
+    </section>
+
+    <section class="panel step">
+      <h2><span class="step-index">06</span>真人照片替换与案例页导出</h2>
+      <p class="section-desc">上传五张真人照片，生成可分享的独立案例页。</p>
+      <div class="grid-3">
+        <label>用户姓名（脱敏可填“用户A”）
+          <input id="caseName" type="text" value="用户A">
+        </label>
+        <label>年龄
+          <input id="caseAge" type="number" value="29" min="10" max="80">
+        </label>
+        <label>场景
+          <input id="caseScene" type="text" value="商务发布会">
+        </label>
+      </div>
+
+      <div class="grid-3">
+        <label>front（正面）
+          <input id="caseFront" type="file" accept="image/*">
+        </label>
+        <label>side（侧面）
+          <input id="caseSide" type="file" accept="image/*">
+        </label>
+        <label>back（背面）
+          <input id="caseBack" type="file" accept="image/*">
+        </label>
+        <label>before（定制前）
+          <input id="caseBefore" type="file" accept="image/*">
+        </label>
+        <label>after（定制后）
+          <input id="caseAfter" type="file" accept="image/*">
+        </label>
+      </div>
+
+      <div id="caseThumbs" class="thumb-grid"></div>
+      <div class="action-row">
+        <button id="exportCaseBtn" class="primary">导出真人案例页（HTML）</button>
+      </div>
+      <div id="caseExportResult" class="result"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>文档归档目录：docs/project_docs</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

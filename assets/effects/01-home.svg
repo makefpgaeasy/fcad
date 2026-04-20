@@ -1,0 +1,52 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F4EA"/>
+      <stop offset="1" stop-color="#E7F3F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <rect x="40" y="30" width="1360" height="70" rx="18" fill="#FFFFFF" stroke="#D8DDD8"/>
+  <text x="80" y="74" font-family="Segoe UI" font-size="26" fill="#1F2A2A">FitTailor</text>
+  <text x="260" y="74" font-family="Segoe UI" font-size="16" fill="#526060">首页</text>
+  <text x="330" y="74" font-family="Segoe UI" font-size="16" fill="#526060">趋势</text>
+  <text x="410" y="74" font-family="Segoe UI" font-size="16" fill="#526060">我的体型</text>
+  <rect x="1170" y="45" width="200" height="40" rx="10" fill="#184A45"/>
+  <text x="1215" y="70" font-family="Segoe UI" font-size="14" fill="#FFFFFF">开始定制</text>
+
+  <rect x="40" y="125" width="880" height="730" rx="24" fill="#FFFFFF" stroke="#D8DDD8"/>
+  <text x="75" y="175" font-family="Segoe UI" font-size="34" font-weight="700" fill="#1F2A2A">流行穿搭</text>
+  <text x="75" y="205" font-family="Segoe UI" font-size="16" fill="#526060">根据体型与风格偏好智能推荐</text>
+
+  <rect x="75" y="235" width="255" height="280" rx="16" fill="#EEF4F2"/>
+  <rect x="345" y="235" width="255" height="280" rx="16" fill="#F5EFE5"/>
+  <rect x="615" y="235" width="255" height="280" rx="16" fill="#EAF0F8"/>
+  <text x="95" y="540" font-family="Segoe UI" font-size="18" fill="#1F2A2A">极简西装套装</text>
+  <text x="365" y="540" font-family="Segoe UI" font-size="18" fill="#1F2A2A">都市衬衫裙</text>
+  <text x="635" y="540" font-family="Segoe UI" font-size="18" fill="#1F2A2A">柔感剪裁大衣</text>
+
+  <rect x="75" y="575" width="795" height="250" rx="16" fill="#F6FAF8" stroke="#D8DDD8"/>
+  <text x="95" y="620" font-family="Segoe UI" font-size="22" fill="#1F2A2A">个性化推荐</text>
+  <text x="95" y="650" font-family="Segoe UI" font-size="15" fill="#526060">依据肩型: 溜肩，腰比: 中等，偏好版型: 合身</text>
+  <rect x="95" y="685" width="180" height="44" rx="10" fill="#184A45"/>
+  <text x="140" y="713" font-family="Segoe UI" font-size="14" fill="#FFFFFF">查看详情</text>
+
+  <rect x="950" y="125" width="450" height="350" rx="24" fill="#FFFFFF" stroke="#D8DDD8"/>
+  <text x="980" y="170" font-family="Segoe UI" font-size="24" fill="#1F2A2A">体型快照</text>
+  <rect x="980" y="190" width="390" height="250" rx="16" fill="#F6FAF8"/>
+  <circle cx="1080" cy="260" r="42" fill="#D9E8E4"/>
+  <rect x="1048" y="302" width="64" height="100" rx="24" fill="#D9E8E4"/>
+  <text x="1160" y="260" font-family="Segoe UI" font-size="14" fill="#526060">肩型: 溜肩</text>
+  <text x="1160" y="288" font-family="Segoe UI" font-size="14" fill="#526060">胸围: 88.5 cm</text>
+  <text x="1160" y="316" font-family="Segoe UI" font-size="14" fill="#526060">腰围: 69.2 cm</text>
+  <text x="1160" y="344" font-family="Segoe UI" font-size="14" fill="#526060">臀围: 93.1 cm</text>
+
+  <rect x="950" y="505" width="450" height="350" rx="24" fill="#FFFFFF" stroke="#D8DDD8"/>
+  <text x="980" y="550" font-family="Segoe UI" font-size="24" fill="#1F2A2A">操作流程</text>
+  <rect x="980" y="575" width="390" height="245" rx="16" fill="#F6FAF8"/>
+  <text x="1005" y="620" font-family="Segoe UI" font-size="14" fill="#526060">1. 上传照片与身高</text>
+  <text x="1005" y="655" font-family="Segoe UI" font-size="14" fill="#526060">2. 生成量体参数</text>
+  <text x="1005" y="690" font-family="Segoe UI" font-size="14" fill="#526060">3. 选择款式并定制</text>
+  <text x="1005" y="725" font-family="Segoe UI" font-size="14" fill="#526060">4. 导出图纸并预览</text>
+  <text x="1005" y="760" font-family="Segoe UI" font-size="14" fill="#526060">5. 提交订单</text>
+</svg>

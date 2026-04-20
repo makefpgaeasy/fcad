@@ -1,0 +1,53 @@
+<svg width="1440" height="900" viewBox="0 0 1440 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1440" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F7F9"/>
+      <stop offset="1" stop-color="#ECF3FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg4)"/>
+  <rect x="40" y="30" width="1360" height="840" rx="22" fill="#FFFFFF" stroke="#D9DEE8"/>
+  <text x="80" y="86" font-family="Segoe UI" font-size="30" font-weight="700" fill="#232A35">图纸导出中心</text>
+
+  <rect x="80" y="120" width="820" height="700" rx="16" fill="#FBFCFE" stroke="#D9DEE8"/>
+  <text x="110" y="165" font-family="Segoe UI" font-size="18" fill="#3D4654">版片草图面板</text>
+  <rect x="110" y="190" width="760" height="600" rx="12" fill="#FFFFFF" stroke="#D9DEE8"/>
+
+  <path d="M180 320 C240 250, 320 250, 390 320 L390 560 C320 610, 240 610, 180 560 Z" stroke="#4F6D8A" stroke-width="2" fill="#F4F8FC"/>
+  <path d="M440 330 C500 270, 590 270, 640 330 L640 550 C580 600, 500 600, 440 550 Z" stroke="#4F6D8A" stroke-width="2" fill="#F4F8FC"/>
+  <path d="M680 340 C730 300, 790 300, 840 340 L840 540 C790 580, 730 580, 680 540 Z" stroke="#4F6D8A" stroke-width="2" fill="#F4F8FC"/>
+
+  <line x1="180" y1="320" x2="390" y2="320" stroke="#98A8BA" stroke-dasharray="5 5"/>
+  <line x1="440" y1="330" x2="640" y2="330" stroke="#98A8BA" stroke-dasharray="5 5"/>
+  <line x1="680" y1="340" x2="840" y2="340" stroke="#98A8BA" stroke-dasharray="5 5"/>
+
+  <text x="215" y="300" font-family="Segoe UI" font-size="12" fill="#6C7A8B">前身片</text>
+  <text x="490" y="310" font-family="Segoe UI" font-size="12" fill="#6C7A8B">后身片</text>
+  <text x="735" y="320" font-family="Segoe UI" font-size="12" fill="#6C7A8B">袖片</text>
+
+  <rect x="940" y="120" width="420" height="700" rx="16" fill="#FBFCFE" stroke="#D9DEE8"/>
+  <text x="970" y="165" font-family="Segoe UI" font-size="18" fill="#3D4654">导出文件包</text>
+
+  <rect x="970" y="190" width="360" height="72" rx="10" fill="#FFFFFF" stroke="#D9DEE8"/>
+  <text x="995" y="220" font-family="Segoe UI" font-size="14" fill="#3D4654">Pattern.dxf</text>
+  <text x="995" y="242" font-family="Segoe UI" font-size="12" fill="#748296">AAMA 格式，适配工厂系统</text>
+
+  <rect x="970" y="280" width="360" height="72" rx="10" fill="#FFFFFF" stroke="#D9DEE8"/>
+  <text x="995" y="310" font-family="Segoe UI" font-size="14" fill="#3D4654">Pattern.pdf</text>
+  <text x="995" y="332" font-family="Segoe UI" font-size="12" fill="#748296">可读版型，含尺寸标注</text>
+
+  <rect x="970" y="370" width="360" height="72" rx="10" fill="#FFFFFF" stroke="#D9DEE8"/>
+  <text x="995" y="400" font-family="Segoe UI" font-size="14" fill="#3D4654">Pattern.svg</text>
+  <text x="995" y="422" font-family="Segoe UI" font-size="12" fill="#748296">网页预览矢量裁片</text>
+
+  <rect x="970" y="460" width="360" height="72" rx="10" fill="#FFFFFF" stroke="#D9DEE8"/>
+  <text x="995" y="490" font-family="Segoe UI" font-size="14" fill="#3D4654">SpecSheet.pdf</text>
+  <text x="995" y="512" font-family="Segoe UI" font-size="12" fill="#748296">工艺与缝制说明</text>
+
+  <rect x="970" y="550" width="360" height="72" rx="10" fill="#FFFFFF" stroke="#D9DEE8"/>
+  <text x="995" y="580" font-family="Segoe UI" font-size="14" fill="#3D4654">FabricAndTrim.csv</text>
+  <text x="995" y="602" font-family="Segoe UI" font-size="12" fill="#748296">面辅料清单</text>
+
+  <rect x="970" y="680" width="360" height="50" rx="10" fill="#2D5F9A"/>
+  <text x="1080" y="711" font-family="Segoe UI" font-size="14" fill="#FFFFFF">一键下载</text>
+</svg>
